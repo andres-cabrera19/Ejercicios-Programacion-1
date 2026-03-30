@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() {
+    int inicio, fin, salto;
+    int i;
+
+    printf("ponga el numero de inicio: ");
+    scanf("%d", &inicio);
+
+    printf("pon el limite final: ");
+    scanf("%d", &fin);
+
+    printf("ponga el valor del incremento: ");
+    scanf("%d", &salto);
+
+    for (i = inicio; i <= fin; i = i + salto) {
+        printf("%d ", i);
+    }
+    printf("\n\nproceso terminado.\n");
+
+    return 0;
+
+}
